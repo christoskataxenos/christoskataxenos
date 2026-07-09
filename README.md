@@ -7,7 +7,7 @@ A technically versatile IT professional and current Computer Science student, co
 
 ---
 
-##  Professional Summary
+## Professional Summary
 
 - **Global Experience:** Bicultural (English & Greek native speaker) with 8+ years of technical work across Australia, Greece, and Germany.  
 - **Academic Foundation:** B.Sc. in Computer Science at **Hellenic Open University (EAP)** (since Oct 2025).  
@@ -15,7 +15,15 @@ A technically versatile IT professional and current Computer Science student, co
 
 ---
 
-##  Tech Stack & Skills
+## 🔭 Currently
+
+- **Currently learning:** Advanced backend architecture, async Python, and DevOps/containerization patterns.
+- **Open to:** Internships, freelance work, and collaboration on Python/web projects.
+- **Ask me about:** Async Python (FastAPI), Linux/Docker systems, or building tools for the Hellenic Open University community.
+
+---
+
+## Tech Stack & Skills
 
 <p align="left">
   <a href="https://skillicons.dev">
@@ -27,6 +35,18 @@ A technically versatile IT professional and current Computer Science student, co
 - **Systems & Infrastructure:** Linux (Debian/Ubuntu), Docker, Proxmox VE, Git/GitHub, Bash  
 - **IT & Telecom:** Network configuration, systems integration, diagnostics, smart home automation  
 - **Languages:** English (Native), Greek (Native), German (B1 – ifa Akademie Stuttgart)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=christoskataxenos&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=christoskataxenos&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=christoskataxenos&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
@@ -65,6 +85,7 @@ https://github.com/christoskataxenos/Eap-online-compiler
 A web-based compilation & runtime environment for university pseudocode.  
 - **Stack:** JavaScript, HTML5, Web Workers  
 - **Highlight:** Fully client-side execution with custom lexer & parser
+- 🔗 **Live Demo:** https://christoskataxenos.com/Eap-online-compiler/
 
 ---
 
