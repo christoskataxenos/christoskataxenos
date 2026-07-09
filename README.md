@@ -64,6 +64,7 @@ A production‑ready, high‑performance RSS aggregator that fetches news **asyn
 - **Security:** `slowapi` rate limiting, XSS/SSRF protection, HTTP Basic Auth  
 - **DevOps:** Fully Dockerized  
 - **Extra:** AI translation (`deep-translator`), automatic Open Graph image extraction  
+- **🧠 Anti-Slop Engine:** Every article is scored by a 5-layer quality engine that auto-filters clickbait, AI-generated "slop" text, spam/promo content, and near-duplicates before they reach the feed.  
 
 ### Docker Image
 [![Docker Image Version](https://img.shields.io/docker/v/christosk89/feedflow?sort=semver&logo=docker&label=Docker%20Hub)](https://hub.docker.com/repository/docker/christosk89/feedflow/general)
