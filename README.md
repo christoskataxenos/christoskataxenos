@@ -41,11 +41,11 @@ A technically versatile IT professional and current Computer Science student, co
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=christoskataxenos&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=christoskataxenos&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=christoskataxenos&show_icons=true&theme=tokyonight&hide_border=true" alt="Christos' GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=christoskataxenos&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=christoskataxenos&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=christoskataxenos&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
