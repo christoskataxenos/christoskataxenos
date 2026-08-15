@@ -38,14 +38,11 @@ A technically versatile IT professional and current Computer Science student, co
 
 ---
 
-## 📊 GitHub Stats & Activity
+## 📊 GitHub Stats
 
 <p align="left">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=christoskataxenos&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="Christos' GitHub Stats" />
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=christoskataxenos&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=christoskataxenos&theme=tokyo-night&hide_border=true&area=true" alt="Christos' GitHub Activity Graph" />
 </p>
 
 ---
