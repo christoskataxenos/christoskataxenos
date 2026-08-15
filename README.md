@@ -73,6 +73,14 @@ A production‑ready, high‑performance RSS aggregator that fetches news **asyn
 
 #  Key Projects
 
+## **dikastis**
+https://github.com/christoskataxenos/dikastis  
+An autonomous DevSecOps platform and security gate engine that continuously audits source code, secrets, dependencies, IaC, and live web endpoints (DAST) with AI-powered remediation.
+- **Stack:** Go (Cobra CLI), SQLite, SvelteKit, TypeScript, Three.js (WebGL Cockpit), Gitleaks, Semgrep, Trivy, Checkov
+- **Highlight:** Integrated 3-level Vulnerability Radar, ISO 27001:2022 policy engine, live web security header auditor, and one-click AI code remediation diffs (NVIDIA NIM / Llama 3.3 / Local Ollama)
+
+---
+
 ## **aetherflow-orchestrator**  
 https://github.com/christoskataxenos/aetherflow-orchestrator  
 An asynchronous DAG task & agent orchestration engine.  
