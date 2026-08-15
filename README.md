@@ -47,7 +47,23 @@ A technically versatile IT professional and current Computer Science student, co
 
 ---
 
-#  Featured Project  
+#  Featured Projects
+
+## **Dikastis (The Judge)** `[Alpha]`
+An autonomous DevSecOps platform and compliance engine that continuously audits source code, secrets, dependencies, IaC, and live web endpoints (DAST) with AI-powered remediation.
+
+🔗 **Repository:** https://github.com/christoskataxenos/dikastis
+
+### Tech Stack & Architecture
+- **Backend & Core Engine:** Go (`go1.25`), Cobra CLI, SQLite3 Vault
+- **Frontend Cockpit:** SvelteKit, TypeScript, Three.js (WebGL Cyber Core), Chart.js
+- **Security Toolchain:** Gitleaks (Secrets), Semgrep (SAST), Trivy (SCA/CVE), Checkov (IaC Hardening), Syft (SBOM)
+- **Live Web Radar (DAST):** Passive HTTP Security Headers, SSL/TLS telemetry & cookie hygiene inspection
+- **AI Remediation:** NVIDIA NIM & Local Homelab Ollama (1-click code diffs & strategic Markdown reports)
+- **Compliance:** Built-in ISO 27001:2022 policy framework & Statement of Applicability (SoA)
+
+---
+
 ## **Pharos News Feed**
 
 A production‑ready, high‑performance RSS aggregator that fetches news **asynchronously** and presents them in an **interactive 3D WebGL environment**.
@@ -69,14 +85,6 @@ A production‑ready, high‑performance RSS aggregator that fetches news **asyn
 ---
 
 #  Key Projects
-
-## **dikastis**
-https://github.com/christoskataxenos/dikastis  
-An autonomous DevSecOps platform and security gate engine that continuously audits source code, secrets, dependencies, IaC, and live web endpoints (DAST) with AI-powered remediation.
-- **Stack:** Go (Cobra CLI), SQLite, SvelteKit, TypeScript, Three.js (WebGL Cockpit), Gitleaks, Semgrep, Trivy, Checkov
-- **Highlight:** Integrated 3-level Vulnerability Radar, ISO 27001:2022 policy engine, live web security header auditor, and one-click AI code remediation diffs (NVIDIA NIM / Llama 3.3 / Local Ollama)
-
----
 
 ## **aetherflow-orchestrator**  
 https://github.com/christoskataxenos/aetherflow-orchestrator  
