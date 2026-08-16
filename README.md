@@ -3,7 +3,7 @@
 ### IT Systems Specialist • Computer Science Student • Software Developer  
 Based near Stuttgart, Germany
 
-A technically versatile IT professional and current Computer Science student, combining international experience in system administration, network integration, and building automation with modern software engineering and backend development.
+A technically versatile IT professional and current Computer Science student, combining international experience in system administration, network integration, and building automation with modern software engineering, backend development, and DevOps.
 
 ---
 
@@ -11,15 +11,15 @@ A technically versatile IT professional and current Computer Science student, co
 
 - **Global Experience:** Bicultural (English & Greek native speaker) with 8+ years of technical work across Australia, Greece, and Germany.  
 - **Academic Foundation:** B.Sc. in Computer Science at **Hellenic Open University (EAP)** (since Oct 2025).  
-- **Tech Transition:** Moving from systems engineering & telecom integration into software development, DevOps, and technical systems engineering.
+- **Tech Transition:** Moving from systems engineering & telecom integration into full-stack software development, DevOps, and technical systems engineering.
 
 ---
 
-## 🔭 Currently
+## Currently
 
-- **Currently learning:** Advanced backend architecture, async Python, and DevOps/containerization patterns.
-- **Open to:** Internships, freelance work, and collaboration on Python/web projects.
-- **Ask me about:** Async Python (FastAPI), Linux/Docker systems, or building tools for the Hellenic Open University community.
+- **Currently learning:** Advanced backend architecture (Go & async Python), SvelteKit, and DevOps/containerization patterns.
+- **Open to:** Internships, freelance work, and collaboration on Go, Python, and modern web platforms.
+- **Ask me about:** Go microservices, async Python (FastAPI), Linux/Docker systems, and web performance optimization.
 
 ---
 
@@ -27,18 +27,19 @@ A technically versatile IT professional and current Computer Science student, co
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,js,typescript,c,mysql,docker,linux,bash,git,vscode,html,css" alt="My Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=go,python,typescript,js,svelte,c,mysql,docker,linux,bash,git,vscode,html,css" alt="My Tech Stack" />
   </a>
 </p>
 
-- **Programming:** Python, JavaScript, TypeScript, C, SQL  
+- **Programming:** Go, Python, JavaScript, TypeScript, C, SQL  
+- **Frontend & Web:** SvelteKit, Svelte 5, HTML5, CSS3, Tailwind CSS, Three.js  
 - **Systems & Infrastructure:** Linux (Debian/Ubuntu), Docker, Proxmox VE, Git/GitHub, Bash  
 - **IT & Telecom:** Network configuration, systems integration, diagnostics, smart home automation  
 - **Languages:** English (Native), Greek (Native), German (B1 – ifa Akademie Stuttgart)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="left">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=christoskataxenos&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="Christos' GitHub Stats" />
@@ -47,28 +48,34 @@ A technically versatile IT professional and current Computer Science student, co
 
 ---
 
-#  Featured Projects
+# Featured Projects
 
-## **Dikastis (The Judge)** `[Alpha]`
-An autonomous DevSecOps platform and compliance engine that continuously audits source code, secrets, dependencies, IaC, and live web endpoints (DAST) with AI-powered remediation.
+## **Daedalus — Unified Web Intelligence & Cyber Defense Platform** `[Active]`
 
-🔗 **Repository:** https://github.com/christoskataxenos/dikastis
+An open-source full-stack platform that unifies **Technical SEO Intelligence** and **Automated Cyber Defense & Compliance** into a single, high-performance cockpit interface.
 
-### Tech Stack & Architecture
-- **Backend & Core Engine:** Go (`go1.25`), Cobra CLI, SQLite3 Vault
-- **Frontend Cockpit:** SvelteKit, TypeScript, Three.js (WebGL Cyber Core), Chart.js
-- **Security Toolchain:** Gitleaks (Secrets), Semgrep (SAST), Trivy (SCA/CVE), Checkov (IaC Hardening), Syft (SBOM)
-- **Live Web Radar (DAST):** Passive HTTP Security Headers, SSL/TLS telemetry & cookie hygiene inspection
-- **AI Remediation:** NVIDIA NIM & Local Homelab Ollama (1-click code diffs & strategic Markdown reports)
-- **Compliance:** Built-in ISO 27001:2022 policy framework & Statement of Applicability (SoA)
+- **Main Repository:** https://github.com/christoskataxenos/daedalus
+- **Ecosystem Roadmap & Kanban:** https://github.com/users/christoskataxenos/projects/3/views/1?layout_template=board
+
+### Architecture & Subprojects
+Daedalus operates on a modular multi-repo ecosystem orchestrating two dedicated engines:
+- **Dikastis Subproject** (https://github.com/christoskataxenos/dikastis): Automated DevSecOps compliance engine aggregating multi-scanner findings (Trivy, Gitleaks, Semgrep, Checkov), ISO/IEC 27001:2022 policy scoring, and passive live web security header audits.
+- **Arachne Subproject** (https://github.com/christoskataxenos/arachne): Deep SEO crawler with headless Chrome (Rod CDP) JS rendering, 12+ on-page and technical checks, competitor comparisons, and streaming AI recommendations.
+
+### Tech Stack
+- **Backend & Core Orchestration:** Go (`net/http`, pure-Go SQLite persistence, Colly v2 crawler engine)
+- **Frontend Cockpit:** SvelteKit 2 + Svelte 5 (embedded directly into the Go executable via `embed.FS`)
+- **Security & Compliance:** Aggregated SAST/SCA/IaC parsing, ISO 27001 compliance scoring, TLS telemetry
+- **AI Remediation:** Real-time Server-Sent Events (SSE) streaming with local Ollama or NVIDIA NIM
+- **DevOps:** Standalone binary distribution and Dockerized deployment
 
 ---
 
 ## **Pharos News Feed**
 
-A production‑ready, high‑performance RSS aggregator that fetches news **asynchronously** and presents them in an **interactive 3D WebGL environment**.
+A production-ready, high-performance RSS aggregator that fetches news asynchronously and presents them in an interactive 3D WebGL environment.
 
-🔗 **Repository:** https://github.com/christoskataxenos/Pharos-News-Feed
+- **Repository:** https://github.com/christoskataxenos/Pharos-News-Feed
 
 ### Tech Stack
 - **Backend:** Python, FastAPI, SQLite (WAL mode)  
@@ -76,15 +83,14 @@ A production‑ready, high‑performance RSS aggregator that fetches news **asyn
 - **Performance:** `aiohttp` async scraping, cursor pagination, background threading  
 - **Security:** `slowapi` rate limiting, XSS/SSRF protection, HTTP Basic Auth  
 - **DevOps:** Fully Dockerized  
-- **Extra:** AI translation (`deep-translator`), automatic Open Graph image extraction  
-- **🧠 Anti-Slop Engine:** Every article is scored by a 5-layer quality engine that auto-filters clickbait, AI-generated "slop" text, spam/promo content, and near-duplicates before they reach the feed.  
+- **Anti-Slop Engine:** Every article is scored by a 5-layer quality engine that auto-filters clickbait, AI-generated slop text, spam/promo content, and near-duplicates before they reach the feed.  
 
 ### Docker Image
 [![Docker Image Version](https://img.shields.io/docker/v/christosk89/feedflow?sort=semver&logo=docker&label=Docker%20Hub)](https://hub.docker.com/repository/docker/christosk89/feedflow/general)
 
 ---
 
-#  Key Projects
+# Key Projects
 
 ## **aetherflow-orchestrator**  
 https://github.com/christoskataxenos/aetherflow-orchestrator  
@@ -99,7 +105,7 @@ https://github.com/christoskataxenos/Eap-online-compiler
 A web-based compilation & runtime environment for university pseudocode.  
 - **Stack:** JavaScript, HTML5, Web Workers  
 - **Highlight:** Fully client-side execution with custom lexer & parser
-- 🔗 **Live Demo:** https://christoskataxenos.com/Eap-online-compiler/
+- **Live Demo:** https://christoskataxenos.com/Eap-online-compiler/
 
 ---
 
@@ -127,7 +133,7 @@ High-performance video frame extraction pipeline for ML datasets.
 
 ---
 
-#  Background Highlights
+# Background Highlights
 
 - **Systems & Network Specialist — Sydney, Australia (2014–2017):**  
   Smart home automation, telecom network structures, security hardware integration.
@@ -141,7 +147,7 @@ High-performance video frame extraction pipeline for ML datasets.
 
 ---
 
-#  Connect with Me
+# Connect with Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/christos-kataxenos-4b9588267/" target="_blank">
