@@ -59,7 +59,7 @@ I believe that documenting failures is just as valuable as sharing successful pr
 
 ## Desktop & command-line apps
 
-- **[RandeBoo](https://github.com/christoskataxenos/Randeboo-Booking-Manager)** — Manages appointments for small service businesses in a Python desktop app.
+- **[RandeBoo](https://github.com/christoskataxenos/Randeboo-Booking-Manager)** — I worked with my teammates in **Team 1** at the Hellenic Open University (ΠΛΗΠΡΟ) to build this Python desktop app for managing appointments.
 - **[PULSE](https://github.com/christoskataxenos/habit-tracker-webapp)** — Tracks daily activities and focus sessions on Windows and Linux.
 - **[WorkingHourLog](https://github.com/christoskataxenos/WorkingHourLog)** — Logs hours, mileage, pickups and deliveries from the command line.
 
