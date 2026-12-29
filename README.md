@@ -1,27 +1,35 @@
 # Christos Kataxenos
 
-I build tools for students and system administrators. I study Computer Science at the Hellenic Open University (ΕΑΠ).
+I build tools for automating development tasks, auditing websites and working with data. My projects range from command-line utilities to desktop apps and browser-based simulators.
 
 [Website](https://christoskataxenos.com) · [Technical blog](https://christoskataxenos.com/blog) · [LinkedIn](https://www.linkedin.com/in/christos-kataxenos-4b9588267/) · [Email](mailto:christosk8926@gmail.com)
 
-## EAP Online Compiler
+## Automation & developer tools
 
-I built my first browser interpreter because getting Greek pseudocode to run on my laptop kept breaking my C setup. Now my classmates can step through an algorithm, inspect variables and draw diagrams without installing anything.
+- **[AetherFlow](https://github.com/christoskataxenos/aetherflow-orchestrator)** — Runs dependent tasks in parallel when possible and streams execution logs to a visual dashboard.
+- **[DevToolsInstall](https://github.com/christoskataxenos/DevToolsInstall)** — Installs groups of development tools on Windows using WinGet.
+- **[Papatzis Spotter](https://github.com/christoskataxenos/papatzis-spotter)** — Analyzes source code locally and flags repetitive patterns for review.
 
-I maintain the [EAP Online Compiler](https://github.com/christoskataxenos/Eap-online-compiler), an independent student project. I added support for the textbook form, kept existing exercises working and added a [regression test](https://github.com/christoskataxenos/Eap-online-compiler/blob/313023930189b68bcbe3b5a528092b2d181999d5/tests/interpreter_test.js#L250).
+## Web infrastructure & security
 
-[Try the compiler](https://christoskataxenos.com/Eap-online-compiler/index.html?theme=light) · [How it started](https://christoskataxenos.com/blog/human-vs-compiler) · [Report a problem](https://github.com/christoskataxenos/Eap-online-compiler/issues/new/choose)
+- **[Daedalus](https://github.com/christoskataxenos/daedalus)** — Combines website audits and security findings in one dashboard.
+- **[Dikastis](https://github.com/christoskataxenos/dikastis)** — Collects findings from code, dependency and infrastructure scanners.
+- **[Arachne](https://github.com/christoskataxenos/arachne)** — Crawls websites to identify technical SEO issues and compare pages.
 
-## Other projects
+## Media & data
 
-| Project | What it does |
-| --- | --- |
-| [DevToolsInstall](https://github.com/christoskataxenos/DevToolsInstall) | Sets up a Windows development machine with a graphical installer for WinGet packages. |
-| [Daedalus](https://github.com/christoskataxenos/daedalus) | Brings together security checks from [Dikastis](https://github.com/christoskataxenos/dikastis) and technical SEO reports from [Arachne](https://github.com/christoskataxenos/arachne). |
-| [Pharos](https://github.com/christoskataxenos/Pharos-News-Feed) | Collects RSS feeds with Python and FastAPI, then filters duplicate stories and clickbait. |
-| [Papatzis Spotter](https://github.com/christoskataxenos/papatzis-spotter) | Flags code patterns for review locally. Its scores highlight where to look more closely. |
-| [Video to ML Suite](https://github.com/christoskataxenos/video-to-ml-suite) | Extracts frames from video for computer vision datasets using OpenCV. |
+- **[Pharos](https://github.com/christoskataxenos/Pharos-News-Feed)** — Aggregates RSS feeds and filters duplicate stories and clickbait.
+- **[Video to ML Suite](https://github.com/christoskataxenos/video-to-ml-suite)** — Extracts video frames with OpenCV to build computer vision datasets.
+- **[Prompt Engineering](https://christoskataxenos.com/prompt-engineering)** — Turns reporting notes into structured prompts for Greek-language journalism.
 
-## Writing and applied AI
+## Desktop & command-line apps
 
-I write about [what happens when a pseudocode course leads to a C exam](https://christoskataxenos.com/blog/oss-confusion-methodology) and the tools I build along the way. I built a [Greek prompt builder](https://christoskataxenos.com/prompt-engineering) that turns reporting notes into a prompt for the chosen article format.
+- **[RandeBoo](https://github.com/christoskataxenos/Randeboo-Booking-Manager)** — Manages appointments for small service businesses in a Python desktop app.
+- **[PULSE](https://github.com/christoskataxenos/habit-tracker-webapp)** — Tracks daily activities and focus sessions on Windows and Linux.
+- **[WorkingHourLog](https://github.com/christoskataxenos/WorkingHourLog)** — Logs hours, mileage, pickups and deliveries from the command line.
+
+## Simulators & interpreters
+
+- **[Raspberry Pi Emulator](https://github.com/christoskataxenos/rpi-emulator)** — Simulates GPIO circuits with LEDs and sensors for Python and C/C++ experiments.
+- **[RAID Simulator](https://github.com/christoskataxenos/raid-in-c)** — Models RAID 1, 1E, 4 and 5 in C.
+- **[EAP Online Compiler](https://github.com/christoskataxenos/Eap-online-compiler)** — Runs Greek pseudocode in the browser with a step debugger and diagram editors.
