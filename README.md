@@ -1,8 +1,43 @@
 # Christos Kataxenos
 
-I build tools for automating development tasks, auditing websites and working with data. My projects range from command-line utilities to desktop apps and browser-based simulators.
+**Software Development · Systems Engineering · Automation · Applied AI**
+
+I build software to solve practical problems. Most of my projects start with something I find unnecessarily complicated, repetitive, inefficient, or simply missing.
+
+My work spans systems engineering, software development, infrastructure automation, cybersecurity, data processing and applied artificial intelligence. I enjoy working across different layers of technology, from low-level programming and system architecture to desktop applications and modern web platforms.
+
+I have a particular interest in understanding how things work under the hood. That curiosity has led me to experiment with interpreters, hardware emulation, distributed workflows, security analysis, machine learning datasets and developer tooling.
+
+## Development philosophy
+
+- **Practicality** — Build software that addresses a real need.
+- **Simplicity** — Keep complexity proportional to the problem.
+- **Maintainability** — Write code that another developer can understand, modify and extend.
+- **Privacy** — Prefer local processing and user control over data whenever possible.
+- **Accessibility** — Make technical tools approachable for a wider audience.
+- **Responsible AI** — Use AI to accelerate development while retaining human judgment, verification and accountability.
+
+## Technologies I work with
+
+| Domain | Technologies |
+|---|---|
+| Languages | Python, Go, C, JavaScript, TypeScript, SQL |
+| Frontend | React, Next.js, SvelteKit, Tailwind CSS |
+| Backend | FastAPI, Node.js, REST APIs |
+| Infrastructure | Linux, Docker, Virtualization, Networking |
+| Databases | PostgreSQL, SQLite, MySQL |
+| Data & AI | OpenCV, LLM integrations, NLP, Data Processing |
+| Engineering | Git, Automated Testing, Debugging, Code Review |
+
+## Beyond the code
+
+I also maintain a technical blog where I document development experiences, engineering decisions, security incidents, failed experiments and lessons learned along the way.
+
+I believe that documenting failures is just as valuable as sharing successful projects.
 
 [Website](https://christoskataxenos.com) · [Technical blog](https://christoskataxenos.com/blog) · [LinkedIn](https://www.linkedin.com/in/christos-kataxenos-4b9588267/) · [Email](mailto:christosk8926@gmail.com)
+
+---
 
 ## Automation & developer tools
 
